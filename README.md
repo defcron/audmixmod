@@ -3,6 +3,8 @@
 
 **audmixmod** is a comprehensive audio processing powerhouse that converts audio files to MusicXML format (amongst others) while providing extensive audio transformations, AI-powered hearing features, and professional-grade analysis capabilities, as well as AI-driven audio analysis, program usage suggestions, audio engineering recommendations, and some artifically intelligent DSP routines. Think of it as the Swiss Navy tool belt for audio analysis, transcription, and creative sound manipulation. It is a new project and so it may not work completely as mentioned, and so if you notice something from this documentation that's missing from the program or doesn't work properly, filing an issue would be helpful and is encouraged.
 
+If audmixmod helps with your audio work, you can [support maintenance through GitHub Sponsors](https://github.com/sponsors/defcron).
+
 ## 🚀 Features Overview
 
 ### Core Audio Processing
